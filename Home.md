@@ -13,29 +13,29 @@ INDICE
 [Antes de la Instalación](https://github.com/junta-de-andalucia/doctor-linux/wiki/AntesInstalacion)
 
 
-[drlinux:Instalación de Linux](https://github.com/junta-de-andalucia/doctor-linux/wiki/InstalaciónDeLinux)
+[Instalación de Linux](https://github.com/junta-de-andalucia/doctor-linux/wiki/InstalaciónDeLinux)
 
 
-[drlinux:El arranque](https://github.com/junta-de-andalucia/doctor-linux/wiki/ElArranque)
+[El arranque](https://github.com/junta-de-andalucia/doctor-linux/wiki/ElArranque)
 
 
-[drlinux:Detección de Hardware](https://github.com/junta-de-andalucia/doctor-linux/wiki/DeteccionHardware)
+[Detección de Hardware](https://github.com/junta-de-andalucia/doctor-linux/wiki/DeteccionHardware)
 
 
-[drlinux:La pantalla](https://github.com/junta-de-andalucia/doctor-linux/wiki/LaPantalla)
+[La pantalla](https://github.com/junta-de-andalucia/doctor-linux/wiki/LaPantalla)
 
 
-[drlinux:Instalación de Software](https://github.com/junta-de-andalucia/doctor-linux/wiki/InstalacionSoftware)
+[Instalación de Software](https://github.com/junta-de-andalucia/doctor-linux/wiki/InstalacionSoftware)
 
 
-[drlinux:DNI electrónico y certificados](https://github.com/junta-de-andalucia/doctor-linux/wiki/DNIEElectronicoYCertificados)
+[DNI electrónico y certificados](https://github.com/junta-de-andalucia/doctor-linux/wiki/DNIEElectronicoYCertificados)
 
 
-[drlinux:Redes e Internet](https://github.com/junta-de-andalucia/doctor-linux/wiki/RedesEInternet)
+[Redes e Internet](https://github.com/junta-de-andalucia/doctor-linux/wiki/RedesEInternet)
 
 
-[drlinux:Personalización](https://github.com/junta-de-andalucia/doctor-linux/wiki/Personalizacion)
+[Personalización](https://github.com/junta-de-andalucia/doctor-linux/wiki/Personalizacion)
 
 
-[drlinux:Optimización y Rendimiento](https://github.com/junta-de-andalucia/doctor-linux/wiki/OptimizacionYRendimiento)
+[Optimización y Rendimiento](https://github.com/junta-de-andalucia/doctor-linux/wiki/OptimizacionYRendimiento)
 
